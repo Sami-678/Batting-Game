@@ -1,0 +1,311 @@
+/* first we have to make the class according to there display  */
+.none {
+  display: none;
+}
+
+.flex {
+  display: flex;
+}
+
+.block {
+  display: block;
+}
+
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  align-content: center;
+  height: 100vh;
+  background-image: url(https://cdn.britannica.com/47/148847-050-C4FB5341/Cricket-bat-ball.jpg);
+  /* linear-gradient(rgba(0, 0, 0, 0.5), #6b7675) */
+  background-size: cover;
+  /* real one is  , */
+  /* background-position : center */
+  background-position: center bottom;
+  /* 👈 important */
+}
+
+/*----------------------------username-------------------------------  */
+
+#name-wrapper {
+  display: block;
+  margin: 150px auto;
+  border: 1px solid transparent;
+  height: 200px;
+  width: 250px;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  align-content: center;
+  border-radius: 10px;
+  background-color: rgba(255, 255, 255, 0.6);
+}
+
+#name-wrapper:hover {
+  color: aliceblue;
+  /* background-color: rgba(251, 248, 235, 0.9); */
+  background-color: rgba(180, 175, 160, 0.8);
+}
+
+#name {
+  background-color: rgba(255, 255, 255, 0.6);
+  font-size: 18px;
+  height: 22px;
+  width: 80%;
+  border-radius: 6px;
+  border: none;
+}
+
+#name-next {
+  color: rgb(57, 58, 59);
+  margin-top: 10px;
+  background-color: rgba(255, 255, 255, 0.6);
+  border: none;
+  font-size: 16px;
+  height: 23px;
+  width: 25%;
+  text-align: center;
+  justify-content: center;
+  align-items: center;
+  border-radius: 6px
+}
+
+/*----------------------------username ends-------------------------------  */
+
+/* ------------------------------team starts------------------------------  */
+
+#team-wrapper {
+  border: 1px solid black;
+  margin: 100px auto;
+  background-color: rgba(255, 255, 255, 0.3);
+
+  /* Changed height to min-height to prevent overflow when boxes wrap */
+  min-height: 60vh;
+  width: 90vw;
+  /* Wider default for better spacing */
+  max-width: 1240px;
+
+  /* Responsive Flexbox Logic */
+  /* display: flex; */
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  /* Centering boxes within the container */
+  gap: 20px;
+  padding: 20px;
+  border-radius: 10px;
+  color: rgb(89, 90, 91);
+  box-sizing: border-box;
+  /* Ensures padding doesn't increase width */
+}
+
+/* Individual Team Boxes */
+#team-wrapper .team {
+  border: 1px solid rgba(0, 0, 0, 0.2);
+  background: rgba(255, 255, 255, 0.6);
+  height: 160px;
+  width: 160px;
+  /* Center text inside box */
+  display: flex;
+  text-align: center;
+  justify-content: center;
+  align-items: center;
+
+  font-style: italic;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  font-weight: 700;
+  font-size: 24px;
+  color: #2c3e50;
+  /* Deep professional slate */
+
+  border-radius: 15px;
+  transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+  cursor: pointer;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+}
+
+/* Hover Effect - Vibrant Cricket Green Theme */
+#team-wrapper .team:hover {
+  background-color: rgba(255, 255, 255, 0.3);
+  color: white;
+  transform: translateY(-10px);
+  /* Lifts the box up */
+  box-shadow: 0 15px 20px rgba(39, 174, 96, 0.3);
+}
+
+/* ------------------------------team starts ends------------------------------  */
+/* ---------------------select coin--------------------------------- */
+
+#toss-wrapper {
+  /* Give the wrapper a width so it knows where "center" is */
+  width: 400px;
+  height: 200px;
+  margin: 100px auto;
+  position: relative;
+  /* Essential for children to be absolute */
+  border: none;
+}
+
+#toss-wrapper .coin {
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  position: absolute;
+  transform-origin: center;
+  transition: 2s ease;
+
+}
+
+#toss-wrapper .coin:hover {
+  transform: rotateX(360deg);
+}
+
+/* Position Head to the Left */
+#toss-wrapper #first-coin {
+  left: 20px;
+  background-image: url('image/cropped_circle_image.png');
+}
+
+/* Position Tail to the Right */
+#toss-wrapper #second-coin {
+  right: 20px;
+  background-image: url('image/cropped_circle_image (1).png');
+}
+
+
+/* --------------------select coin ends--------------------------------- */
+
+
+
+
+#play-wrapper {
+  background-color: rgba(255, 255, 255, 0.3);
+  height: 320px;
+  width: 300px;
+  font-size: 20px;
+  border-radius: 20px;
+}
+
+#play {
+  background-color: rgba(0, 0, 0, 0.05);
+  height: 30px;
+  border: none;
+  border-radius: 20px;
+  color: aliceblue;
+  font-size: 20px;
+}
+
+#play:hover {
+  background-color: rgba(255, 255, 255, 0.3);
+  color: black;
+}
+
+#play-wrapper #wickets,
+#play-wrapper #score {
+  background-color: aliceblue;
+  padding: 5px;
+  border-radius: 10px;
+}
+
+/* Initially hide the result screens */
+.show-result,
+#won,
+#loss {
+  display: none;
+}
+
+/* Optional: Center the result on the screen */
+.show-result {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  text-align: center;
+  background: rgba(255, 255, 255, 0.6);
+  padding: 20px;
+  border-radius: 15px;
+  z-index: 100;
+}
+
+/* --------------------- RESPONSIVE BREAKPOINTS (Based on DOM Width) --- */
+
+/* 1240px: Default grid handles this via auto-fit */
+
+@media (max-width: 900px) {
+  #team-wrapper {
+    grid-template-columns: repeat(2, 1fr);
+    /* Force 2 columns */
+    padding: 20px;
+  }
+
+  #team-wrapper .team {
+    height: 150px;
+    font-size: 20px;
+  }
+}
+
+@media (max-width: 640px) {
+  #name-wrapper {
+    margin: 0px 0 100px;
+    margin-bottom: 200px;
+  }
+
+  #team-wrapper,
+  #toss-wrapper {
+    grid-template-columns: (1, 1fr);
+    /* Single column stack */
+    margin: 40px auto;
+  }
+
+  #team-wrapper .team {
+    height: 120px;
+  }
+
+  #toss-wrapper {
+    /* background-color: aliceblue; */
+    height: 150px;
+    align-items: center;
+    justify-content: space-around;
+    gap: 0;
+    padding: 0px;
+    position: relative;
+    margin-bottom: 200px;
+  }
+
+  #toss-wrapper .coin {
+    position: absolute;
+    width: 100px;
+    height: 100px;
+  }
+
+  #toss-wrapper #first-coin {
+    left: 45px;
+  }
+
+  #toss-wrapper #second-coin {
+    right: 45px;
+  }
+
+  #play-wrapper {
+    margin-bottom: 200px;
+  }
+
+  .show-result {
+    margin-bottom: 600px;
+  }
+
+  #won,
+  #loss {
+    height: 180px;
+    width: 200px;
+    font-size: 18px;
+    text-align: center;
+    justify-content: center;
+    align-items: center;
+  }
+}
