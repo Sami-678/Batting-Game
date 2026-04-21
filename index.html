@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- username section starts -->
+    <div id="name-wrapper" class="flex">
+        <input type="text" id="name" placeholder="Enter Your Username">
+        <button id="name-next">Next</button>
+    </div>
+    <!-- username section ends -->
+                                            <!-- select team  -->
+<div id="team-wrapper" class="none">
+    <div class="team">Pakistan</div>
+    <div class="team">South Africa</div>
+    <div class="team">England</div>
+    <div class="team">New Zealand</div>
+    <div class="team">West Indies</div>
+    <div class="team">SMIT Cheeteh</div>
+</div>
+                                       <!-- select team ends -->
+
+                                       <!-- Toss selection  -->
+<div id="toss-wrapper" class="none">
+    <div class="coin" id="first-coin"></div>
+    <div class="coin" id="second-coin"></div>
+</div>
+                                       <!-- Toss selection ends -->
+
+                                       <!-- Toss selection  -->
+<div id="toss-wrapper" class="none">
+<div class="coin" id="1">Heads</div>
+<div class="coin" id="2">Tails</div>
+</div>
+                                       <!-- Toss selection ends -->
+
+                                       <!-- select batting or bowling  -->
+<div id="batting-selection-wrapper" class="none">
+    <div class="batting-option" id="batting">Batting</div>
+    <div class="batting-option" id="bowling">Bowling</div>
+</div>
+                                       <!-- select batting or bowling ends -->
+
+                                       <!-- show details  -->
+<div id="play-wrapper" class="none">
+    <p id="team"></p>
+    <p>Name: <span id="name"></span></p>
+    <p>Type: <span id="type"></span></p>
+    <p>Wickets: <span id="wickets"></span></p>
+    <p>Score: <span id="score"></span></p>
+    <p>Target: <span id="target">N/A</span></p>
+    <button id="play">Click to Play</button>
+</div>
+                                       <!-- show details ends -->
+<!-- if won  -->
+ <div class="show-result">
+ <div id="won">
+    <h1>👏🏻 Hurray! <br>🎉 You won the Match 🎉</h1>
+ </div>
+ <div id="loss">
+    <h1>😔 Sorry ! <br>😢 You loss the Match 🥺</h1>
+ </div>
+</div>
+    <script src="script.js"></script>
+</body>
+
+</html>
